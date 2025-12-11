@@ -1,0 +1,583 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amar Shop - Your Online Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+
+ 
+
+<div class="container">
+
+
+ <div class="logo">
+    <div class="container">
+<button class="menu-toggle-button" id="menuToggle">
+ ☰ 
+</button> 
+ 
+ <aside class="sidebar" id="sidebarMenu">
+<h3>Categories</h3>
+<ul>
+<BUtton><li>Makeup</li></BUtton> 
+<BUtton> <li>BABY & MOM CARE</li></BUtton> 
+<BUtton><li>BAG</li></BUtton> 
+ <BUtton><li>Condoms</li></BUtton> 
+<BUtton><li>Groceries</li></BUtton> 
+ <BUtton> <li>MEDICINE</li></BUtton> 
+ <BUtton> <li>Mens Fashion</li></BUtton> 
+</ul>
+ </aside>
+</div>
+
+<script>
+const toggleButton = document.getElementById('menuToggle');
+const sidebar = document.getElementById('sidebarMenu');
+
+toggleButton.addEventListener('click', () => {
+sidebar.classList.toggle('active');
+ toggleButton.classList.toggle('active'); // বাটনটি দেখতে কেমন হবে তার জন্য
+});
+</script>
+
+
+ <img src="rk.jpg" alt="Amar Shop Logo">
+ </div>
+ <nav>
+
+<ul>
+ <div class="search-cart">
+ <input type="text" placeholder="Search products...">
+
+ </div>
+<li><a href="#">Home</a></li>
+<li><a href="#">Products</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Contact</a></li>
+<div class="cart">
+ <img src="https://via.placeholder.com/30x30?text=Cart" alt="Cart">
+ <span id="cart-count">0</span>
+ </div>
+ </ul>
+
+ </nav>
+
+</div>
+ </header> 
+
+
+
+
+
+
+
+
+
+
+    <section class="hero">
+        <div class="container">
+            <div class="bg-slider"></div>
+            <h1>Welcome to Amar Shop</h1>
+            <p>Discover amazing products at unbeatable prices.</p>
+            <button>Shop Now</button>
+        </div>
+    </section>
+
+<div class="category-section">
+    <div class="section-header">
+        <h3 class="section-title">✨ Shop by Categories</h3>
+        <a href="#" class="view-all">View All &gt;</a>
+    </div>
+    <div class="category-container">
+        <div class="category-list">
+            
+            <div class="category-item">
+                <div class="item-image">
+                    
+                </div>
+                <p class="item-name">Makeup</p>
+            </div>
+            
+            <div class="category-item">
+                <div class="item-image">
+                    
+                </div>
+                <p class="item-name">BABY & MOM CARE</p>
+            </div>
+            
+            <div class="category-item">
+                <div class="item-image empty">
+                    
+                    <span class="icon">📦</span>
+                </div>
+                <p class="item-name">Lubricants & Sprays</p>
+            </div>
+
+            <div class="category-item">
+                <div class="item-image">
+                    
+                </div>
+                <p class="item-name">Skincare</p>
+            </div>
+
+            <div class="category-item">
+                <div class="item-image">
+                    
+                </div>
+                <p class="item-name">Haircare</p>
+            </div>
+
+            <div class="category-item">
+                <div class="item-image">
+                    
+                </div>
+                <p class="item-name">Fragrance</p>
+            </div>
+
+            <div class="category-item">
+                <div class="item-image">
+                    
+                </div>
+                <p class="item-name">Wellness & Nutrition</p>
+            </div>
+            
+            </div> </div> </div> 
+    
+
+    <div class="container">
+        <div class="trending-header">
+            <p><strong>Trending Now</strong></p>
+            <p class="trending-subtitle">More popular products with exciting deals</p>
+            <a href="#" class="see-all">See all</a>
+        </div>
+
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="discount-tag">10% OFF</div>
+                <div class="product-image">
+                    <img src="path/to/product-image.png" alt="Meril Baby Lotion 200 ml">
+                </div>
+                <div class="product-details">
+                    <p class="product-name">Meril Baby Lotion 200 ml</p>
+                    <p class="price-old">৳350</p>
+                    <p class="price-current">৳3150</p>
+                    <div class="controls">
+                        <div class="quantity-control">
+                            <button class="qty-btn">-</button>
+                            <input type="text" value="1" readonly>
+                            <button class="qty-btn">+</button>
+                        </div>
+                        <div class="action-icons">
+                            <button class="icon-btn" title="Add to Wishlist"><i class="far fa-heart"></i></button>
+                            <button class="icon-btn" title="Quick View"><i class="far fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="actions">
+                        <button class="btn add-to-cart">Add to Cart</button>
+                        <button class="btn buy-now">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+
+            </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+<section class="new-arrivals-section">
+    <div class="header-section">
+        <h2 class="title">🔷 New Arrivals</h2> 
+        <p class="subtitle">Discover our latest products and fresh collections</p>
+        <a href="#" class="view-all-btn">View All ></a>
+    </div>
+
+    <div class="product-grid">
+        <div class="product-card">
+            <span class="badge new-badge">NEW</span>
+            <span class="badge available-badge">Available</span>
+            <div class="product-image-container">
+                <img src="p1.jpg" alt="Livon Hair Serum 50 ml" class="product-image">
+            </div>
+            <div class="product-info">
+                <p class="stock">Stock: 300</p>
+                <p class="product-name">Livon Hair Serum 50 ml</p>
+                <div class="price-row">
+                    <p class="price">৳250</p>
+                    <span class="stock-status in-stock">In Stock</span>
+                </div>
+                <div class="qty-row">
+                    <label for="qty1" class="qty-label">Qty:</label>
+                    <div class="qty-control">
+                        <button class="qty-btn">-</button>
+                        <input type="text" id="qty1" value="1" class="qty-input">
+                        <button class="qty-btn">+</button>
+                    </div>
+                </div>
+                <div class="actions">
+                    <button class="btn add-btn">Add</button>
+                    <button class="btn buy-btn">💖 Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <span class="badge available-badge">Available</span>
+            <div class="product-image-container">
+                <img src="p2.jpg" alt="Parachute Advanced Beliphool Coconut Hair Oil 400 ml" class="product-image">
+            </div>
+            <div class="product-info">
+                <p class="stock">Stock: 300</p>
+                <p class="product-name">Parachute Advanced Beliphool Coconut Hair Oil 400 ml</p>
+                <div class="price-row">
+                    <p class="price">৳410</p>
+                    <span class="stock-status in-stock">In Stock</span>
+                </div>
+                <div class="qty-row">
+                    <label for="qty2" class="qty-label">Qty:</label>
+                    <div class="qty-control">
+                        <button class="qty-btn">-</button>
+                        <input type="text" id="qty2" value="1" class="qty-input">
+                        <button class="qty-btn">+</button>
+                    </div>
+                </div>
+                <div class="actions">
+                    <button class="btn add-btn">Add</button>
+                    <button class="btn buy-btn">💖 Buy Now</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="product-card">
+            <span class="badge available-badge">Available</span>
+            <div class="product-image-container">
+                <img src="p3.jpg" alt="ACI Savlon Baby Wipes (Antibacterial) 120 pcs" class="product-image">
+            </div>
+            <div class="product-info">
+                <p class="stock">Stock: 300</p>
+                <p class="product-name">ACI Savlon Baby Wipes (Antibacterial) 120 pcs</p>
+                <div class="price-row">
+                    <p class="price">৳285</p>
+                    <span class="stock-status in-stock">In Stock</span>
+                </div>
+                <div class="qty-row">
+                    <label for="qty3" class="qty-label">Qty:</label>
+                    <div class="qty-control">
+                        <button class="qty-btn">-</button>
+                        <input type="text" id="qty3" value="1" class="qty-input">
+                        <button class="qty-btn">+</button>
+                    </div>
+                </div>
+                <div class="actions">
+                    <button class="btn add-btn">Add</button>
+                    <button class="btn buy-btn">💖 Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <span class="badge available-badge">Available</span>
+            <div class="product-image-container">
+                <img src="p4.jpg" alt="NeoCare Baby Wipes 180 pcs" class="product-image">
+            </div>
+            <div class="product-info">
+                <p class="stock">Stock: 300</p>
+                <p class="product-name">NeoCare Baby Wipes 180 pcs</p>
+                <div class="price-row">
+                    <p class="price">৳260</p>
+                    <span class="stock-status in-stock">In Stock</span>
+                </div>
+                <div class="qty-row">
+                    <label for="qty4" class="qty-label">Qty:</label>
+                    <div class="qty-control">
+                        <button class="qty-btn">-</button>
+                        <input type="text" id="qty4" value="1" class="qty-input">
+                        <button class="qty-btn">+</button>
+                    </div>
+                </div>
+                <div class="actions">
+                    <button class="btn add-btn">Add</button>
+                    <button class="btn buy-btn">💖 Buy Now</button>
+                </div>
+
+
+
+
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+<section class="new-arrivals-section">
+    
+
+    <div class="product-grid">
+        <div class="product-card">
+            <span class="badge new-badge">NEW</span>
+            <span class="badge available-badge">Available</span>
+            <div class="product-image-container">
+                <img src="p1.jpg" alt="Livon Hair Serum 50 ml" class="product-image">
+            </div>
+            <div class="product-info">
+                <p class="stock">Stock: 300</p>
+                <p class="product-name">Livon Hair Serum 50 ml</p>
+                <div class="price-row">
+                    <p class="price">৳250</p>
+                    <span class="stock-status in-stock">In Stock</span>
+                </div>
+                <div class="qty-row">
+                    <label for="qty1" class="qty-label">Qty:</label>
+                    <div class="qty-control">
+                        <button class="qty-btn">-</button>
+                        <input type="text" id="qty1" value="1" class="qty-input">
+                        <button class="qty-btn">+</button>
+                    </div>
+                </div>
+                <div class="actions">
+                    <button class="btn add-btn">Add</button>
+                    <button class="btn buy-btn">💖 Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <span class="badge available-badge">Available</span>
+            <div class="product-image-container">
+                <img src="p2.jpg" alt="Parachute Advanced Beliphool Coconut Hair Oil 400 ml" class="product-image">
+            </div>
+            <div class="product-info">
+                <p class="stock">Stock: 300</p>
+                <p class="product-name">Parachute Advanced Beliphool Coconut Hair Oil 400 ml</p>
+                <div class="price-row">
+                    <p class="price">৳410</p>
+                    <span class="stock-status in-stock">In Stock</span>
+                </div>
+                <div class="qty-row">
+                    <label for="qty2" class="qty-label">Qty:</label>
+                    <div class="qty-control">
+                        <button class="qty-btn">-</button>
+                        <input type="text" id="qty2" value="1" class="qty-input">
+                        <button class="qty-btn">+</button>
+                    </div>
+                </div>
+                <div class="actions">
+                    <button class="btn add-btn">Add</button>
+                    <button class="btn buy-btn">💖 Buy Now</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="product-card">
+            <span class="badge available-badge">Available</span>
+            <div class="product-image-container">
+                <img src="p3.jpg" alt="ACI Savlon Baby Wipes (Antibacterial) 120 pcs" class="product-image">
+            </div>
+            <div class="product-info">
+                <p class="stock">Stock: 300</p>
+                <p class="product-name">ACI Savlon Baby Wipes (Antibacterial) 120 pcs</p>
+                <div class="price-row">
+                    <p class="price">৳285</p>
+                    <span class="stock-status in-stock">In Stock</span>
+                </div>
+                <div class="qty-row">
+                    <label for="qty3" class="qty-label">Qty:</label>
+                    <div class="qty-control">
+                        <button class="qty-btn">-</button>
+                        <input type="text" id="qty3" value="1" class="qty-input">
+                        <button class="qty-btn">+</button>
+                    </div>
+                </div>
+                <div class="actions">
+                    <button class="btn add-btn">Add</button>
+                    <button class="btn buy-btn">💖 Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <span class="badge available-badge">Available</span>
+            <div class="product-image-container">
+                <img src="p4.jpg" alt="NeoCare Baby Wipes 180 pcs" class="product-image">
+            </div>
+            <div class="product-info">
+                <p class="stock">Stock: 300</p>
+                <p class="product-name">NeoCare Baby Wipes 180 pcs</p>
+                <div class="price-row">
+                    <p class="price">৳260</p>
+                    <span class="stock-status in-stock">In Stock</span>
+                </div>
+                <div class="qty-row">
+                    <label for="qty4" class="qty-label">Qty:</label>
+                    <div class="qty-control">
+                        <button class="qty-btn">-</button>
+                        <input type="text" id="qty4" value="1" class="qty-input">
+                        <button class="qty-btn">+</button>
+                    </div>
+                </div>
+                <div class="actions">
+                    <button class="btn add-btn">Add</button>
+                    <button class="btn buy-btn">💖 Buy Now</button>
+                </div>
+
+
+
+
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <main class="main-content">
+        <section class="top-promos">
+            <div class="main-banner">
+                <h2>DUREX PRODUCTS</h2>
+                <p>EXTRA 10% OFF</p>
+                <button>SHOP NOW</button>
+            </div>
+            <div class="side-promo orange-box">
+                <p>Amaar Shop</p>
+                <p>Login for exclusive deals</p>
+            </div>
+            <div class="side-promo blue-box">
+                <p>Amaar Shop</p>
+                <p>Download our app</p>
+            </div>
+        </section>
+
+        <section class="shop-by-categories">
+            <h3>🛒 Shop by Categories</h3>
+            <div class="categories-list">
+                <div class="category-item">
+                    
+
+<img src="m3.jpg" alt="">
+
+                    <p>Makeup</p>
+                </div>
+                <div class="category-item">
+   <img src="m4.jpg" alt="">                 
+                    <p>BABY & MOM CARE</p>
+                </div>
+                <div class="category-item">
+                    
+
+<img src="m1.jpg" alt="">
+
+                    <p>bag</p>
+                </div>
+                <div class="category-item">
+                    
+
+<img src="m2.jpg" alt="">
+
+                    <p>Groceries</p>
+                </div>
+                <div class="category-item">
+ <img src="m5.jpg" alt="">                   
+                    <p>Lubricants & Sprays</p>
+                </div>
+
+ <div class="category-item">
+ <img src="m5.jpg" alt="">                   
+                    <p>Lubricants & Sprays</p>
+                </div>
+
+ <div class="category-item">
+ <img src="m5.jpg" alt="">                   
+                    <p>Lubricants & Sprays</p>
+                </div>
+  <div class="category-item">
+ <img src="m5.jpg" alt="">                   
+                    <p>Lubricants & Sprays</p>
+                </div>               
+
+                </div>
+        </section>
+    </main>
+</div>
+
+
+<section class="find-banner">
+        <div class="banner-content">
+            <h2>Cant Find What You are Looking For?</h2>
+            <p>Explore our complete catalog with thousands of products</p>
+            <a href="#" class="browse-button">
+                Browse All Products <i class="fas fa-chevron-right"></i>
+            </a>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-grid">
+            
+            <div class="footer-column about-us">
+                <div class="logo-name">
+                    <img src="rk.jpg" alt="Amaar shop Logo" class="footer-logo"> 
+                    <h3>Amaar shop</h3>
+                    <h4>আমার শপ</h4>
+                </div>
+                <p>Your trusted destination for authentic Surgical and cosmetics products. Bringing premium quality and radiant beauty to your doorstep.</p>
+                <p class="health-tag">
+                    <i class="fas fa-heart"></i> Health that inspires confidence
+                </p>
+            </div>
+
+            <div class="footer-column quick-links">
+                <h6>Quick Links</h6>
+                <ul>
+                    <li><a href="#">Profile</a></li>
+                    <li><a href="#">Products</a></li>
+                    <li><a href="#">My Orders</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Shopping Cart</a></li>
+                    <li><a href="#">About Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column contact-us">
+                <h6>Contact Us</h6>
+                <p><i class="fas fa-map-marker-alt"></i> Dhaka, Bangladesh</p>
+                <p><i class="fas fa-phone"></i> +8801316319610</p>
+                <p><i class="fas fa-envelope"></i> amarshop2025@gmail.com</p>
+            </div>
+
+            <div class="footer-column connect-service">
+                <h6>Connect With Us</h6>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+
+                <div class="customer-service">
+                    <p class="service-label">Customer Service</p>
+                    <p>9 AM - 9 PM Daily</p>
+                    <p>Saturday - Thursday</p>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
